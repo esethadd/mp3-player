@@ -48,9 +48,11 @@ Build, flash, and monitor in one command:
 idf.py build flash monitor
 ```
 
-## Current Status
+## Current Status & Demo
 
 The project is currently under development.
+
+[![Watch the demo](https://img.youtube.com/vi/GK8FiqkKn7k/0.jpg)](https://www.youtube.com/shorts/GK8FiqkKn7k)
 
 Currently implemented:
 
