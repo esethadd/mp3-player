@@ -19,7 +19,6 @@
 #include "input_manager.h"
 
 /* -- Initialize Peripherals -- */
-
 void scroll_wheel_init();
 void buttons_init();
 void scrolls_init();

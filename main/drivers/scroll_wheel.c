@@ -212,20 +212,23 @@ void buttons_init() {
         )
     );
 
-    
+    // Testing Input Manager
+    /*
     xTaskCreate (
         scroll_wheel_task,
         "scroll_wheel_task",
         2048,
         NULL,       
-        5,
+        1,
         NULL
     );
+    */
 }
 
 
 
 /* -- Testing Input Manager -- */
+
 static void scroll_wheel_task(void *arg)
 {
     Inputs_t button_input;
@@ -268,6 +271,7 @@ static void scroll_wheel_task(void *arg)
         } // if
     } // while
 }
+
 
 
 static void IRAM_ATTR button_isr_handler(void *arg) {

@@ -1,21 +1,16 @@
 #include <stdio.h>
 #include "scroll_wheel.h"
+#include "ui.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "driver/gpio.h"
 
 void app_main(void){
 
-    // gui init
     input_manager_init();
-    //sd card init
-    scroll_wheel_init();
-    //usbc init
+    scroll_wheel_init();    
+    ui_init();
 
-    // delay for startup
-    while (1) {
-        // do something
-    }
 }
 
 

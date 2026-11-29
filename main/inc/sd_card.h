@@ -1,13 +1,16 @@
 #ifndef SD_CARD_H
 #define SD_CARD_H
 
-#define MOSI_PIN 1
-#define MISO_PIN 1
-#define CS_PIN   1
-#define SCLK_PIN 1
+#define SD_CS 12
+
+#include "driver/sdspi_host.h"
+#include "esp_vfs_fat.h"
+#include "sdmmc_cmd.h"
+#include <stdio.h>
+
 
 /* -- Initalize SPI Peripheral -- */
-void sd_card_init();
+void sd_init();
 
 
 

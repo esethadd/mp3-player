@@ -1,7 +1,7 @@
 #ifndef INPUT_MANAGER_H
 #define INPUT_MANAGER_H
 
-#define QUEUE_LENGTH 256
+#define QUEUE_LENGTH 128
 
 #include <stdlib.h>
 #include <stdbool.h>
@@ -9,6 +9,7 @@
 
 typedef struct InputManager InputManager;
 
+/* -- Input Types -- */
 typedef enum {
     FORWARD,
     BACK,

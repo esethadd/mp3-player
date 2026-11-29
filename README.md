@@ -2,7 +2,7 @@
 
 An embedded MP3 player built around the **ESP32-S3** using **ESP-IDF**.
 
-The goal of this project is to create a standalone MP3 player with a responsive user interface that allows users to browse music, control playback, and interact with the device using physical buttons and a rotary encoder.
+The goal of this project is to create a standalone MP3 player with a responsive user interface that allows users to browse music, control playback, and interact with the device using physical buttons and a rotary encoder scroll wheel.
 
 ## ESP-IDF
 
@@ -54,20 +54,26 @@ The project is currently under development.
 
 Currently implemented:
 
-- Button input using GPIO interrupts
-- Rotary encoder input
-- FreeRTOS-based input handling
-- Input manager for receiving input events
+- Functional UI w/ scroll wheel and button user inputs.
 
 
 ## Future Work
 
 Planned additions include:
 
-- Display driver
 - LVGL graphical interface
+    - Artist, Album, Settings Menu
+    - Loading MP3 Details onto the menu
+
 - SD card driver
-- MP3 decoding and processing
+    - SD card check 
+    - Loop through SD card
+
+- MP3 processing
+
+- USB-C communication
+
+- Custom PCB
 
 
 ## License
