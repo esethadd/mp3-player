@@ -22,7 +22,8 @@ The prototype of the project currently uses:
 
 Initial schematic for the board: 
 
-<img width="547" height="391" alt="ipod_pcb_schematic" src="https://github.com/user-attachments/assets/74930990-e4c5-4314-86b2-742a54bbdfa5" />
+<img width="512" height="352" alt="ipod_pcb_schematic" src="https://github.com/user-attachments/assets/306fa96b-42fe-461c-8e55-240de92f905d" />
+
 
 ## Building
 
