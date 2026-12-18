@@ -76,3 +76,12 @@ Desktop.ini
 *.workspace # General workspace files, can be from various tools
 *.suo       # Visual Studio Solution User Options
 *.sln.docstates # Visual Studio
+
+# KiCad
+*.kicad_prl
+*-backups/
+_autosave-*
+*.lck
+*.kicad_sch-bak
+fp-info-cache
+\#auto_saved_files\#

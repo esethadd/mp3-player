@@ -12,13 +12,16 @@ The project currently uses:
 
 ## Hardware
 
-The project currently uses:
+The prototype of the project currently uses:
 
 - **ESP32-S3**
 - Adafruit ANO Rotary Navigation Encoder
 - Adafruit 160x80 0.96" TFT Display
 - USB-C Breakout Board
 - MicroSD Breakout Board
+
+Initial schematic for the board: 
+
 
 ## Building
 
